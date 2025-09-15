@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amenity Search Map</title>
+    <!-- Load the JavaScript Maps SDK core API -->
+    <link rel="stylesheet" href="https://js.arcgis.com/4.33/esri/themes/light/main.css" />
+    <script src="https://js.arcgis.com/4.33/"></script>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="main.js"></script>
+</head>
+<body>
+    <!-- herder container -->
+    <header class="header">
+        <h2>Public Amenity Search Map</h2>
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search for location..." class="search-input">
+            <button id="search-btn" class="search-btn">Search</button>
+        </div>
+        <!-- Query Box -->
+        <div class="query-box">
+            <input type="text" id="query-input" placeholder="query 'parks'-'hospitals'-'librarys'..." class="query-input">
+            <button id="query-btn" class="query-btn" onclick="featureQuery()">Submit</button>
+        </div>
+    </header>
+
+    <!-- web map container -->
+    <div id="viewdiv"></div>
+    
+    <!-- load main map method  -->
+    <script>loadMap();</script>
+</body>
+</html>
