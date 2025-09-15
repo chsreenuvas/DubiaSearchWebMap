@@ -13,7 +13,7 @@ This project is a public Amenity Search Map web application that uses the ArcGIS
 
 #Setup Instructions
 -Clone the repository:
--git clone https://github.com/chsreenuvas/AmenitySearchMap
+-git clone https://github.com/chsreenuvas/DubiaSearchWebMap
 -Open the project folder in your code editor (e.g., Visual Studio Code).
 -Open index.html in your browser to see the map in action.
 -Modify the GeoJSON data in the data.geojson file as needed.
@@ -26,4 +26,5 @@ This project is a public Amenity Search Map web application that uses the ArcGIS
 ![search for location](imgs/search_abudubia.png)
 ![query for parks](imgs/query_parks.png)
 ![query for hospitals](imgs/query_hospitals.png)
+
 ![query for librarys](imgs/query_librarys.png)
